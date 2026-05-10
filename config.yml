@@ -1,0 +1,12 @@
+concurrent_uploads: 24
+host: ssh7.vast.ai
+json_path: E:/sd/config.json
+port: 12859
+remote_dir: /workspace/remote
+user: root
+whitelist:
+- .jpg
+- .jpeg
+- .png
+- .webp
+- .txt
